@@ -3,296 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atonia Insurance Brokers</title>
-<meta name="description" content="Atonia Insurance Brokers Limited: independent insurance broking for Nigerian businesses, boards and families. The right cover, with the right insurer, every time.">
+<title>Atonia Insurance Brokers | Independent insurance broking in Nigeria</title>
+<meta name="description" content="Atonia Insurance Brokers Limited: independent insurance broking for Nigerian businesses, boards and families. D&amp;O, cyber, property, staff benefits, professional indemnity and private client cover.">
+<meta property="og:title" content="Atonia Insurance Brokers | Independent insurance broking in Nigeria">
+<meta property="og:description" content="Independent insurance broking for Nigerian businesses, boards and families. The right cover, with the right insurer, every time.">
+<meta name="theme-color" content="#10243E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 230 226'%3E%3Cpath d='M115 5L215 39V125C215 180 170 210 115 221C60 210 15 180 15 125V39Z' fill='%2310243E' stroke='%23C9A45C' stroke-width='10'/%3E%3Cpath d='M115 53L163 173H139L129 145H101L91 173H67ZM115 93L105 125H125Z' fill='%23C9A45C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE  occasion with a formal register: a senior broking house, calm and exact
-   IDEA   the broker's risk survey: a cut-away of a Lagos business at night, every floor a risk, every risk a cover
-   PICTURE an interactive cut-away building (boardroom, data room, staff floor, client floor, warehouse, van, site, home) with live risk notes
-   COLOUR Atonia navy #10243E ground bands, white paper, Atonia gold #C9A45C as the single accent; night theme is the same navy deeper
-   TYPE   Fraunces (the brand's serif voice) + Plus Jakarta Sans
-   LAYOUT laptop: navy hero, copy left and the building right, then white bands; phone: title, building, risk note, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1626);--ink:light-dark(#0f1d30,#eef0f3);--mute:light-dark(#4d5b6d,#a9b5c4);--line:light-dark(#dfe3e8,#22344d);--panel:light-dark(#f4f6f9,#11223a);--navy:#10243E;--deep:#0a1829;--gold:#C9A45C;--goldd:light-dark(#8f6a22,#d9b978);--ok:light-dark(#1d7a49,#6fd39c);--bad:light-dark(#b3392a,#f08f7c);--amb:light-dark(#9a6a08,#e9c46a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-img,svg{max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,60px)}
-h2{font-size:clamp(28px,3.4vw,42px)}
-h3{font-size:21px;line-height:1.2}
-p{margin:0}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
-.lede{font-size:18px;color:var(--mute);max-width:62ch}
-.sec-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:36px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:6px;border:1.5px solid transparent;font:600 15px/1 "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
-.btn.gold{background:var(--gold);color:#10243E}
-.btn.gold:hover{background:#d8b672}
-.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
-.btn.ghost:hover{border-color:#fff}
-.btn.line{border-color:var(--line);color:var(--ink);background:transparent}
-.btn.line:hover{border-color:var(--goldd)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-/* header */
-.top{position:sticky;top:0;z-index:20;background:#10243E;color:#fff;border-bottom:1px solid rgba(201,164,92,.25)}
-.nav{display:flex;align-items:center;gap:20px;height:68px;padding-inline:max(5vw,16px);max-width:1340px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
-.logo svg{width:36px;height:36px}
-.logo b{display:block;font:700 20px/1 Fraunces,Georgia,serif;letter-spacing:.08em}
-.logo small{display:block;font-size:9.5px;letter-spacing:.3em;color:var(--gold);margin-top:5px;border-bottom:1.5px solid var(--gold);padding-bottom:3px}
-.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 10px;border-radius:6px;color:#dfe5ee}
-.links a:hover{color:#fff;background:rgba(255,255,255,.07)}
-.nav .btn{min-height:42px}
-.menu{display:none;margin-left:auto;background:none;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:600 14px "Plus Jakarta Sans",sans-serif}
-.notice{background:#0a1829;color:#c9d2de;font-size:13.5px;padding:9px max(5vw,16px);text-align:center}
-.notice b{color:var(--gold);font-weight:600}
-/* hero */
-.hero{background:radial-gradient(ellipse at 85% 0%,rgba(201,164,92,.16),transparent 55%),linear-gradient(#10243E,#0c1d33);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(28px,4vw,56px);align-items:center}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero .lede{color:#c3cddb;margin-top:20px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
-.facts b{display:block;font:600 19px/1.2 Fraunces,serif;color:#fff}
-.facts span{font-size:13.5px;color:#aebbcc}
-.scene{background:linear-gradient(#0d2038,#13304f);border:1px solid rgba(201,164,92,.28);border-radius:10px;overflow:hidden}
-.scene svg{display:block;width:100%;height:auto;aspect-ratio:760/500}
-.hs{cursor:pointer}
-.hs circle.dot{fill:var(--gold);stroke:#10243E;stroke-width:3}
-.hs circle.ring{fill:none;stroke:var(--gold);stroke-width:2;opacity:0}
-.hs.on circle.dot{fill:#fff}
-.hs.on circle.ring{opacity:1;animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
-.hs:hover circle.dot,.hs:focus circle.dot{fill:#fff}
-.hs:focus{outline:none}
-.hs text{font:700 11px "Plus Jakarta Sans",sans-serif;fill:#10243E;text-anchor:middle;pointer-events:none}
-@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.2);opacity:0}}
-.note{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px 28px;padding:20px 22px;border-top:1px solid rgba(201,164,92,.25);background:rgba(8,20,36,.55)}
-.note h3{color:#fff;font-size:22px}
-.note p{color:#c3cddb;font-size:15px;margin-top:8px}
-.note ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
-.note li{font-size:14.5px;color:#e8edf3;padding-left:22px;position:relative}
-.note li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border:2px solid var(--gold);border-radius:2px;transform:rotate(45deg)}
-.note .ask{grid-column:1/-1;font-family:Fraunces,serif;font-style:italic;font-size:17px;color:var(--gold);margin-top:2px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px 18px;background:rgba(8,20,36,.55)}
-.chip{border:1px solid rgba(255,255,255,.22);background:transparent;color:#dfe5ee;border-radius:99px;min-height:36px;padding:0 14px;font:500 13.5px "Plus Jakarta Sans",sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#10243E}
-/* solutions */
-.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:28px}
-.tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);min-height:48px;padding:0 14px;font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;margin-bottom:-1px}
-.tab[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
-.solgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:32px}
-.solintro h3{font-size:28px}
-.solintro p{color:var(--mute);margin-top:12px}
-.solintro .who{margin-top:18px;font-size:14px;color:var(--mute)}
-.solintro .who b{color:var(--ink)}
-.covers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.cover{border:1px solid var(--line);border-radius:8px;padding:20px;background:var(--bg)}
-.cover h4{margin:0;font:600 17px/1.3 "Plus Jakarta Sans",sans-serif}
-.cover p{color:var(--mute);font-size:15px;margin-top:8px}
-.cover .tag{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--goldd);font-weight:600}
-/* check */
-.check{background:var(--panel)}
-.ckgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
-.qs{display:grid;gap:10px}
-.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
-.q p{font-size:15.5px;font-weight:500}
-.q small{display:block;color:var(--mute);font-size:13px;font-weight:400;margin-top:3px}
-.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.seg button{background:var(--bg);color:var(--ink);border:0;border-left:1px solid var(--line);min-height:44px;min-width:64px;padding:0 10px;font:600 13.5px "Plus Jakarta Sans",sans-serif;cursor:pointer}
-.seg button:first-child{border-left:0}
-.seg button[aria-pressed=true][data-v=y]{background:#1d7a49;color:#fff}
-.seg button[aria-pressed=true][data-v=u]{background:#b07d12;color:#fff}
-.seg button[aria-pressed=true][data-v=n]{background:#b3392a;color:#fff}
-.result{position:sticky;top:90px;background:#10243E;color:#fff;border-radius:10px;padding:24px}
-.gauge{position:relative;width:100%;max-width:260px;margin:0 auto}
-.gauge svg{display:block;width:100%;height:auto}
-.gauge .num{position:absolute;left:0;right:0;bottom:6px;text-align:center}
-.gauge .num b{display:block;font:600 clamp(44px,6vw,58px)/1 Fraunces,serif}
-.gauge .num span{font-size:13.5px;color:#aebbcc}
-.verdict{text-align:center;font-family:Fraunces,serif;font-size:20px;margin:12px 0 16px;color:var(--gold)}
-.gaps{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px}
-.gaps li{padding:10px 12px;border-radius:6px;background:rgba(255,255,255,.06)}
-.gaps li b{display:block;color:#fff}
-.gaps li span{color:#c3cddb}
-.result .btn{width:100%;margin-top:16px}
-.small{font-size:13px;color:var(--mute)}
-.result .small{color:#9fb0c4;margin-top:12px}
-/* tools */
-.tools{display:grid;gap:24px}
-.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3vw,32px)}
-.tool h3{font-size:26px}
-.tool .lede{font-size:16px;margin-top:10px}
-.fields{display:grid;gap:14px;margin-top:20px}
-.field label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
-.money{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:6px;background:var(--bg)}
-.money span{padding:0 0 0 12px;color:var(--mute);font-weight:600}
-.money input,.field input,.field select,.field textarea{width:100%;font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:transparent;border:0;min-height:46px;padding:0 12px}
-.field textarea{min-height:110px;padding:12px;resize:vertical}
-.field>input,.field>select,.field>textarea{border:1.5px solid var(--line);border-radius:6px;background:var(--bg)}
-.money:focus-within,.field>input:focus,.field>select:focus,.field>textarea:focus{border-color:var(--gold);outline:none}
-.out{background:var(--panel);border-radius:8px;padding:clamp(18px,2.5vw,26px);display:grid;gap:16px;align-content:start}
-.big{font:600 clamp(34px,4.4vw,50px)/1 Fraunces,serif;white-space:nowrap}
-.big.bad{color:var(--bad)}
-.big.ok{color:var(--ok)}
-.bars{display:grid;gap:12px}
-.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
-.bar i{display:block;height:22px;border-radius:3px;background:var(--navy);transition:width .35s}
-:root[data-theme=dark] .bar i{background:#4b6b93}
-.bar i.g{background:var(--gold)}
-.bar i.r{background:var(--bad)}
-.bar b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
-.sum{font-size:14.5px;color:var(--mute)}
-.sum b{color:var(--ink)}
-/* process */
-.process{background:#10243E;color:#fff}
-.process .lede{color:#c3cddb}
-.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:40px}
-.route::before{content:"";position:absolute;left:2%;right:2%;top:27px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(201,164,92,.25))}
-.stop{position:relative}
-.stop .pin{width:56px;height:56px;border-radius:50%;background:#0c1d33;border:2px solid var(--gold);display:grid;place-items:center;position:relative}
-.stop .pin svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.stop h3{margin-top:18px;font-size:20px}
-.stop p{color:#c3cddb;font-size:15px;margin-top:8px}
-/* sectors */
-.sectors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.sector{background:var(--bg);padding:22px}
-.sector h3{font-size:19px}
-.sector p{color:var(--mute);font-size:14.5px;margin-top:8px}
-.sector p b{color:var(--ink);font-weight:600}
-/* insights */
-.ins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.post{border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.post .k{font-size:13px;color:var(--goldd);font-weight:600}
-.post h3{font-size:22px}
-.post p{color:var(--mute);font-size:15.5px}
-.post details{margin-top:auto}
-.post summary{cursor:pointer;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;color:var(--ink)}
-.post details div{display:grid;gap:10px;font-size:15.5px;color:var(--ink);padding-top:4px}
-.post details ol{margin:0;padding-left:20px;display:grid;gap:6px}
-/* about */
-.about{background:var(--panel)}
-.abgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px}
-.vm{display:grid;gap:18px;margin-top:24px}
-.vm div{border-left:3px solid var(--gold);padding-left:18px}
-.vm b{display:block;font-family:Fraunces,serif;font-size:18px;font-weight:600}
-.vm p{color:var(--mute);margin-top:4px}
-.values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
-.values div{background:var(--bg);border-radius:8px;padding:18px;border:1px solid var(--line)}
-.values b{font-size:16px}
-.values p{color:var(--mute);font-size:14.5px;margin-top:6px}
-table.kf{width:100%;border-collapse:collapse;background:var(--bg);border-radius:10px;overflow:hidden;font-size:15px}
-.kf th,.kf td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-.kf th{width:38%;color:var(--mute);font-weight:500}
-.kf tr:last-child th,.kf tr:last-child td{border-bottom:0}
-/* faq */
-.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:40px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px;font:600 17px/1.35 "Plus Jakarta Sans",sans-serif;padding:8px 0}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font:500 26px/1 Fraunces,serif;color:var(--goldd);flex:none}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--mute);padding-bottom:18px;max-width:68ch}
-/* contact */
-.contact{background:#10243E;color:#fff}
-.ctgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
-.contact .lede{color:#c3cddb}
-.cdet{display:grid;gap:16px;margin-top:28px}
-.cdet>div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
-.cdet svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.8;margin-top:2px}
-.cdet b{display:block;font-size:13px;color:#aebbcc;font-weight:500}
-.cdet a,.cdet span{font-size:16.5px;color:#fff;text-decoration:none;overflow-wrap:anywhere}
-.form{background:#fff;color:#0f1d30;border-radius:10px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;color-scheme:light}
-.form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.form .field>input,.form .field>select,.form .field>textarea{border-color:#d3d9e1;background:#fff;color:#0f1d30}
-.form label{color:#0f1d30}
-.form .small{color:#5a6676}
-.form .chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#3d4a5b}
-.form .chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:#10243E}
-.sent{display:none;background:#eef6f0;border:1px solid #bfdcc9;border-radius:8px;padding:16px;font-size:14.5px;color:#17452c}
-.sent.show{display:grid;gap:10px}
-.sent pre{white-space:pre-wrap;background:#fff;border:1px solid #d3d9e1;border-radius:6px;padding:10px;font:13px/1.5 ui-monospace,Menlo,monospace;max-height:180px;overflow:auto;margin:0;color:#0f1d30}
-.err{color:#b3392a;font-size:13.5px;min-height:1em}
-/* footer */
-footer{background:#0a1829;color:#aebbcc;font-size:14px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
-footer h4{color:#fff;margin:0 0 12px;font-size:14px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-footer a{text-decoration:none}
-footer a:hover{color:#fff}
-.legal{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;display:grid;gap:8px;font-size:13px}
-@media(max-width:980px){
- .links{display:none}
- .menu{display:inline-flex;align-items:center}
- .nav .btn{display:none}
- .links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#10243E;padding:10px max(5vw,16px) 18px;border-bottom:1px solid rgba(201,164,92,.3)}
- .links.open a{padding:12px 6px;font-size:16px}
- .hero .wrap,.ckgrid,.tool,.solgrid,.abgrid,.faq,.ctgrid{grid-template-columns:minmax(0,1fr)}
- .sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
- .route{grid-template-columns:minmax(0,1fr);gap:26px}
- .route::before{left:27px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:linear-gradient(var(--gold),rgba(201,164,92,.25))}
- .stop{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 18px}
- .stop h3{margin-top:4px}
- .stop p{grid-column:2}
- .result{position:static}
- .hero .wrap{gap:20px}
- .hero .wrap>div:first-child{display:contents}
- .hero h1{order:1}.hero .lede{order:2;margin-top:0}.scene{order:3}.hero .ctas{order:4;margin-top:4px}.hero .facts{order:5;margin-top:8px}
- .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .sec-head{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:600px){
- .covers,.ins,.values,.sectors,.form .row{grid-template-columns:minmax(0,1fr)}
- .facts{grid-template-columns:minmax(0,1fr);gap:12px}
- .note{grid-template-columns:minmax(0,1fr)}
- .q{grid-template-columns:minmax(0,1fr)}
- .seg button{flex:1}
- .bar{grid-template-columns:6.5em minmax(0,1fr) auto;font-size:13px}
- .fgrid{grid-template-columns:minmax(0,1fr)}
- .kf th{width:42%}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hs.on circle.ring{animation:none}.bar i{transition:none}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="ag" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D4AF6A"/><stop offset="100%" stop-color="#A9812F"/></linearGradient>
 <symbol id="shield" viewBox="0 0 230 226"><g transform="translate(5,5)"><path d="M110 0L210 34V120C210 175 165 205 110 216C55 205 10 175 10 120V34Z" fill="#10243E" stroke="url(#ag)" stroke-width="7"/><path d="M110 48L158 168H134L124 140H96L86 168H62ZM110 88L100 120H120Z" fill="url(#ag)"/></g></symbol>
+<symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="3" rx="1"/><path d="M5 14v5M19 14v5M7 11V8a2 2 0 1 1 4 0v3M13 11V8a2 2 0 1 1 4 0v3"/></symbol>
+<symbol id="i-cyber" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/></symbol>
+<symbol id="i-prop" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5"/></symbol>
+<symbol id="i-pi" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+<symbol id="i-crane" viewBox="0 0 24 24"><path d="M6 21V3l12 3H6M10 5v4M18 6v5M16 11h4v3h-4zM3 21h10"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l2 2M15 8l2 2"/></symbol>
+<symbol id="i-health" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/><path d="M12 9v6M9 12h6"/></symbol>
+<symbol id="i-crime" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.8 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.3 2.2-3 2.2-1.5 0-2.7-.6-3.2-1.6"/></symbol>
+<symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 6 3-6M12 21l-3-12M12 21l3-12"/></symbol>
+<symbol id="i-landlord" viewBox="0 0 24 24"><path d="M2 21h20M4 21V8l6-4 6 4v13M16 21v-9h5v9"/><path d="M8 10h4M8 14h4"/></symbol>
+<symbol id="i-claim" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13l2 2 4-4"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="i-cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2"/></symbol>
 </defs></svg>
-
+<a href="#main" class="skip" style="position:absolute;left:-999px">Skip to content</a>
+<div class="util"><div class="wrap">
+ <nav aria-label="Audience"><a href="business.html">Business</a><a href="private-clients.html">Private clients</a><a href="claims.html">Claims</a><a href="insights.html">Insights</a></nav>
+ <span class="contactline">info@atoniabrokers.com · +234 708 535 0152</span>
+</div></div>
 <header class="top">
  <nav class="nav" aria-label="Main">
-  <a class="logo" href="#home" aria-label="Atonia Insurance Brokers, home"><svg><use href="#shield"/></svg><span><b>ATONIA</b><small>INSURANCE BROKERS</small></span></a>
-  <div class="links" id="links">
-   <a href="#solutions">Solutions</a><a href="#check">Cover check</a><a href="#tools">Tools</a><a href="#how">How we work</a><a href="#sectors">Sectors</a><a href="#insights">Insights</a><a href="#about">About</a><a href="#faq">FAQ</a>
+  <a class="logo" href="index.html" aria-label="Atonia Insurance Brokers, home"><svg><use href="#shield"/></svg><span><b>ATONIA</b><small>INSURANCE BROKERS</small></span></a>
+  <div class="menu">
+   <div class="mi"><button aria-expanded="false">Business insurance<svg><use href="#i-down"/></svg></button><div class="mega"><div class="wrap"><div><h4 style="margin-top:0">Boards and governance</h4><ul><li><a href="directors-officers.html">Directors&#x27; and officers&#x27; liability</a></li><li><a href="crime-fidelity.html">Crime and fidelity</a></li></ul></div><div><h4 style="margin-top:0">Financial services and technology</h4><ul><li><a href="cyber.html">Cyber insurance</a></li><li><a href="professional-indemnity.html">Professional indemnity</a></li></ul><h4 style="margin-top:18px">Professional firms</h4><ul><li><a href="liability.html">Public, products and employers&#x27; liability</a></li></ul></div><div><h4 style="margin-top:0">Property and assets</h4><ul><li><a href="property.html">Property and business interruption</a></li><li><a href="construction.html">Contractors&#x27; all risks and plant</a></li><li><a href="transit-motor.html">Goods in transit, cargo and fleet</a></li></ul></div><div><h4 style="margin-top:0">People and benefits</h4><ul><li><a href="group-life.html">Group life assurance</a></li><li><a href="group-health.html">Group health and personal accident</a></li><li><a href="key-person.html">Key person cover</a></li></ul></div><div class="promo"><h3>Not sure what you need?</h3><p>Answer eight questions and see your biggest gaps in three minutes.</p><a class="btn gold" href="tools.html">Take the cover check</a><a href="business.html" style="color:#d9b978;font-weight:600;text-decoration:none">All business insurance →</a></div></div></div></div>
+   <div class="mi"><button aria-expanded="false">Private clients<svg><use href="#i-down"/></svg></button><div class="mega"><div class="wrap"><div><h4>Your home</h4><ul><li><a href="home.html">Home buildings and contents</a></li><li><a href="valuables.html">Jewellery, art and valuables</a></li></ul></div><div><h4>Property income</h4><ul><li><a href="landlords.html">Landlords insurance</a></li></ul></div><div><h4>Your family</h4><ul><li><a href="family-protection.html">Life and family protection</a></li></ul></div><div></div><div class="promo"><h3>Discreet advice for families</h3><p>Homes in Nigeria and abroad, rental income, valuables and family protection.</p><a class="btn gold" href="contact.html?topic=Home%2C+landlord+or+private+client">Talk to us privately</a></div></div></div></div>
+   <div class="mi"><a href="claims.html">Claims</a></div>
+   <div class="mi"><button aria-expanded="false">Tools<svg><use href="#i-down"/></svg></button><div class="mega"><div class="wrap"><div><h4>Check</h4><ul><li><a href="tools.html#check">3-minute cover check</a></li></ul></div><div><h4>Calculate</h4><ul><li><a href="tools.html#underinsurance">Underinsurance calculator</a></li><li><a href="tools.html#staff">Staff cover minimums</a></li></ul></div><div><h4>Claims</h4><ul><li><a href="claims.html">Claims centre</a></li><li><a href="claims.html#first24">First 24 hours checklist</a></li></ul></div><div><h4>Learn</h4><ul><li><a href="insights.html">Insights</a></li><li><a href="about.html#faq">FAQ</a></li></ul></div><div class="promo"><h3>Free, private, instant</h3><p>Nothing you enter leaves the page unless you choose to send it.</p><a class="btn gold" href="tools.html">Open the tools</a></div></div></div></div>
+   <div class="mi"><a href="insights.html">Insights</a></div>
+   <div class="mi"><a href="about.html">About us</a></div>
   </div>
-  <a class="btn gold" href="#contact">Book a cover review</a>
-  <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <a class="btn gold cta" href="contact.html">Request a cover review</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer">Menu</button>
  </nav>
 </header>
 <div class="notice">Atonia Insurance Brokers Limited is <b>completing its licensing with NAICOM</b>. Until our licence is issued we share information and reviews only; we do not arrange or place insurance.</div>
-
-<main id="home">
-<section class="hero band">
- <div class="wrap">
-  <div>
-   <h1>We work for you, <em>not the insurer.</em></h1>
-   <p class="lede">Atonia is an independent insurance broking house in Lagos. We start with your risks, find the gaps in the cover you already hold, take your risk to the market and stand beside you when you claim.</p>
-   <div class="ctas"><a class="btn gold" href="#check">Check your cover in 3 minutes</a><a class="btn ghost" href="#contact">Talk to a broker</a></div>
-   <div class="facts">
-    <div><b>Independent</b><span>Advice shaped by your risks, not by one insurer's products</span></div>
-    <div><b>Plain English</b><span>Every term, limit and exclusion explained before you commit</span></div>
-    <div><b>Claims first</b><span>We prepare you for the claim before you ever need it</span></div>
-   </div>
-  </div>
-  <div class="scene" aria-label="Interactive risk map of a business">
-   <svg viewBox="0 0 760 500" role="group" aria-label="Choose part of the business to see its risks" id="map">
+<div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close></div><div class="panel" role="dialog" aria-label="Menu"><button class="close" data-close>Close</button><div style="clear:both;height:10px"></div><a class="dl" href="index.html">Home</a><details><summary>Business insurance</summary><a href="directors-officers.html">Directors&#x27; and officers&#x27; liability</a><a href="crime-fidelity.html">Crime and fidelity</a><a href="cyber.html">Cyber insurance</a><a href="professional-indemnity.html">Professional indemnity</a><a href="liability.html">Public, products and employers&#x27; liability</a><a href="property.html">Property and business interruption</a><a href="construction.html">Contractors&#x27; all risks and plant</a><a href="transit-motor.html">Goods in transit, cargo and fleet</a><a href="group-life.html">Group life assurance</a><a href="group-health.html">Group health and personal accident</a><a href="key-person.html">Key person cover</a><a href="business.html">All business insurance</a></details><details><summary>Private clients</summary><a href="home.html">Home buildings and contents</a><a href="landlords.html">Landlords insurance</a><a href="valuables.html">Jewellery, art and valuables</a><a href="family-protection.html">Life and family protection</a><a href="private-clients.html">All private client cover</a></details><a class="dl" href="claims.html">Claims centre</a><a class="dl" href="tools.html">Tools</a><a class="dl" href="insights.html">Insights</a><a class="dl" href="about.html">About us</a><a class="dl" href="contact.html">Contact</a><p style="margin-top:24px"><a class="btn gold" href="contact.html" style="width:100%">Request a cover review</a></p></div></div>
+<main id="main">
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="Highlights" tabindex="-1">
+ <div class="slides"><div class="slide on" role="group" aria-roledescription="slide" aria-label="1 of 3">
+ <div><span class="k">Independent insurance broking · Lagos</span><h1>We work for you, <em>not the insurer.</em></h1><p class="lede">We start with your risks, find the gaps in the cover you already hold, take your risk to the market and stand beside you when you claim.</p><div class="ctas"><a class="btn gold" href="contact.html">Request a cover review</a><a class="btn ghost" href="tools.html#check">Take the 3-minute check</a></div></div>
+ <div class="art"><svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="s1sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2f"/><stop offset="1" stop-color="#1c3a60"/></linearGradient><radialGradient id="s1glow" cx=".62" cy=".42" r=".5"><stop offset="0" stop-color="#c9a45c" stop-opacity=".35"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs>
+  <rect width="640" height="440" fill="url(#s1sky)"/><rect width="640" height="440" fill="url(#s1glow)"/>
+  <g fill="#fff" opacity=".6"><circle cx="60" cy="40" r="1.2"/><circle cx="140" cy="80" r="1"/><circle cx="220" cy="30" r="1.4"/><circle cx="510" cy="50" r="1.1"/><circle cx="590" cy="110" r="1.3"/><circle cx="330" cy="60" r=".9"/><circle cx="460" cy="20" r="1"/></g>
+  <g fill="#14304f"><rect x="0" y="300" width="70" height="140"/><rect x="75" y="250" width="50" height="190"/><rect x="130" y="280" width="64" height="160"/><rect x="470" y="260" width="58" height="180"/><rect x="533" y="230" width="46" height="210"/><rect x="584" y="290" width="56" height="150"/></g>
+  <g fill="#e7c987" opacity=".5"><rect x="85" y="262" width="6" height="8"/><rect x="100" y="282" width="6" height="8"/><rect x="85" y="302" width="6" height="8"/><rect x="540" y="246" width="6" height="8"/><rect x="556" y="270" width="6" height="8"/><rect x="480" y="280" width="6" height="8"/><rect x="146" y="296" width="6" height="8"/></g>
+  <g fill="#1b3c63"><rect x="200" y="330" width="80" height="110"/><rect x="380" y="320" width="84" height="120"/></g>
+  <rect x="0" y="420" width="640" height="20" fill="#0a1626"/><rect x="0" y="420" width="640" height="2" fill="#c9a45c" opacity=".4"/>
+  <g class="float">
+   <circle cx="330" cy="190" r="150" fill="none" stroke="#c9a45c" stroke-opacity=".25"/><circle cx="330" cy="190" r="118" fill="none" stroke="#c9a45c" stroke-opacity=".18" stroke-dasharray="4 8"/>
+   <g transform="translate(238,90) scale(.84)"><path d="M110 0L210 34V120C210 175 165 205 110 216C55 205 10 175 10 120V34Z" fill="#10243E" stroke="#d4af6a" stroke-width="5"/><path d="M110 0L210 34V120C210 175 165 205 110 216Z" fill="#0c1c31" opacity=".55"/><path d="M110 48L158 168H134L124 140H96L86 168H62ZM110 88L100 120H120Z" fill="#d4af6a"/></g>
+  </g>
+ </svg></div>
+</div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+ <div><span class="k">Property and business interruption</span><h2 style="font-size:clamp(34px,4.6vw,56px)">Insured for <em>yesterday's</em> naira?</h2><p class="lede">If your sum insured was set before the naira moved, the average clause could cut every property claim you make. Check your position in a minute.</p><div class="ctas"><a class="btn gold" href="tools.html#underinsurance">Run the underinsurance check</a><a class="btn ghost" href="property.html">Property cover explained</a></div></div>
+ <div class="art"><svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="s2sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1f37"/><stop offset="1" stop-color="#18365a"/></linearGradient></defs>
+  <rect width="640" height="440" fill="url(#s2sky)"/>
+  <g stroke="#ffffff" stroke-opacity=".07"><line x1="60" y1="100" x2="600" y2="100"/><line x1="60" y1="180" x2="600" y2="180"/><line x1="60" y1="260" x2="600" y2="260"/><line x1="60" y1="340" x2="600" y2="340"/></g>
+  <g class="float">
+   <rect x="150" y="230" width="140" height="160" fill="none" stroke="#d4af6a" stroke-width="3" stroke-dasharray="8 6"/>
+   <text x="220" y="215" fill="#d4af6a" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Sum insured</text>
+   <rect x="350" y="110" width="140" height="280" fill="#10243E" stroke="#d4af6a" stroke-width="2"/>
+   <rect x="350" y="110" width="140" height="16" fill="#d4af6a"/>
+   <g fill="#e7c987" opacity=".6"><rect x="372" y="146" width="22" height="26"/><rect x="408" y="146" width="22" height="26"/><rect x="444" y="146" width="22" height="26"/><rect x="372" y="190" width="22" height="26"/><rect x="408" y="190" width="22" height="26"/><rect x="444" y="190" width="22" height="26"/><rect x="372" y="234" width="22" height="26"/><rect x="444" y="234" width="22" height="26"/></g>
+   <rect x="400" y="320" width="40" height="70" fill="#0a1626"/>
+   <text x="420" y="95" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Rebuild cost today</text>
+   <line x1="290" y1="230" x2="350" y2="230" stroke="#f08f7c" stroke-width="2" stroke-dasharray="5 5"/><line x1="290" y1="110" x2="350" y2="110" stroke="#f08f7c" stroke-width="2" stroke-dasharray="5 5"/>
+   <line x1="320" y1="114" x2="320" y2="226" stroke="#f08f7c" stroke-width="3"/><path d="M314 122l6-10 6 10M314 218l6 10 6-10" fill="none" stroke="#f08f7c" stroke-width="3"/>
+   <text x="300" y="175" fill="#f08f7c" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700" text-anchor="end">The gap</text>
+  </g>
+  <rect x="0" y="390" width="640" height="50" fill="#0a1626"/><rect x="0" y="390" width="640" height="2" fill="#c9a45c" opacity=".4"/>
+ </svg></div>
+</div>
+<div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+ <div><span class="k">People and benefits</span><h2 style="font-size:clamp(34px,4.6vw,56px)">Your people are <em>your business.</em></h2><p class="lede">Group life of at least three times annual pay is a legal duty for employers. Good health cover helps you keep the people you've worked hard to hire.</p><div class="ctas"><a class="btn gold" href="tools.html#staff">Work out your staff minimums</a><a class="btn ghost" href="group-life.html">Group life explained</a></div></div>
+ <div class="art"><svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="s3sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1c33"/><stop offset="1" stop-color="#1d3d64"/></linearGradient><radialGradient id="s3glow" cx=".5" cy=".75" r=".55"><stop offset="0" stop-color="#c9a45c" stop-opacity=".3"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs>
+  <rect width="640" height="440" fill="url(#s3sky)"/><rect width="640" height="440" fill="url(#s3glow)"/>
+  <g class="float"><path d="M90 300 A230 200 0 0 1 550 300" fill="none" stroke="#d4af6a" stroke-width="6"/><path d="M120 300 A200 172 0 0 1 520 300" fill="none" stroke="#d4af6a" stroke-opacity=".3" stroke-width="2" stroke-dasharray="3 7"/>
+   <g transform="translate(296,70) scale(.22)"><path d="M110 0L210 34V120C210 175 165 205 110 216C55 205 10 175 10 120V34Z" fill="#10243E" stroke="#d4af6a" stroke-width="10"/><path d="M110 48L158 168H134L124 140H96L86 168H62ZM110 88L100 120H120Z" fill="#d4af6a"/></g></g>
+  <g id="crowd">
+   <g fill="#e8edf3"><circle cx="160" cy="268" r="17"/><path d="M134 380v-58a26 26 0 0 1 52 0v58z"/></g>
+   <g fill="#c9d4e2"><circle cx="222" cy="252" r="19"/><path d="M193 380v-66a29 29 0 0 1 58 0v66z"/></g>
+   <g fill="#d4af6a"><circle cx="290" cy="240" r="21"/><path d="M258 380v-74a32 32 0 0 1 64 0v74z"/></g>
+   <g fill="#e8edf3"><circle cx="356" cy="248" r="20"/><path d="M326 380v-70a30 30 0 0 1 60 0v70z"/></g>
+   <g fill="#c9d4e2"><circle cx="420" cy="258" r="18"/><path d="M392 380v-62a28 28 0 0 1 56 0v62z"/></g>
+   <g fill="#e8edf3"><circle cx="478" cy="272" r="15"/><path d="M455 380v-52a23 23 0 0 1 46 0v52z"/></g>
+  </g>
+  <rect x="0" y="380" width="640" height="60" fill="#0a1626"/><rect x="0" y="380" width="640" height="2" fill="#c9a45c" opacity=".4"/>
+ </svg></div>
+</div>
+</div>
+ <div class="hctl"><button class="arrow" id="prev" aria-label="Previous slide"><svg style="transform:rotate(180deg)"><use href="#i-chev"/></svg></button><div class="dots" id="dots"></div><button class="arrow" id="next" aria-label="Next slide"><svg><use href="#i-chev"/></svg></button></div>
+</section>
+<section class="picker band" style="padding-top:0"><div class="wrap rv">
+ <h2>What would you like to protect?</h2>
+ <div class="ptabs" role="tablist" id="ptabs"><button class="ptab" role="tab" data-k="business" aria-selected="true">My business</button><button class="ptab" role="tab" data-k="private" aria-selected="false">My home and family</button></div>
+ <div class="tiles" data-k="business"><a class="tile" href="directors-officers.html"><span class="em"><svg class="ico"><use href="#i-board"/></svg></span><span><b>Directors&#x27; and officers&#x27; liability</b><span>Protects directors personally</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="cyber.html"><span class="em"><svg class="ico"><use href="#i-cyber"/></svg></span><span><b>Cyber insurance</b><span>Breaches, ransomware and downtime</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="property.html"><span class="em"><svg class="ico"><use href="#i-prop"/></svg></span><span><b>Property and business interruption</b><span>Buildings, stock and lost income</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="group-life.html"><span class="em"><svg class="ico"><use href="#i-people"/></svg></span><span><b>Group life assurance</b><span>A legal duty for employers</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="professional-indemnity.html"><span class="em"><svg class="ico"><use href="#i-pi"/></svg></span><span><b>Professional indemnity</b><span>When your advice is your product</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="construction.html"><span class="em"><svg class="ico"><use href="#i-crane"/></svg></span><span><b>Contractors&#x27; all risks and plant</b><span>Projects until handover</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="transit-motor.html"><span class="em"><svg class="ico"><use href="#i-truck"/></svg></span><span><b>Goods in transit, cargo and fleet</b><span>Stock and vehicles on the move</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="crime-fidelity.html"><span class="em"><svg class="ico"><use href="#i-crime"/></svg></span><span><b>Crime and fidelity</b><span>Theft, fraud and dishonesty</span></span><svg class="chev"><use href="#i-chev"/></svg></a></div><div class="tiles" data-k="private" hidden><a class="tile" href="home.html"><span class="em"><svg class="ico"><use href="#i-home"/></svg></span><span><b>Home buildings and contents</b><span>Cover at today&#x27;s rebuild costs</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="landlords.html"><span class="em"><svg class="ico"><use href="#i-landlord"/></svg></span><span><b>Landlords insurance</b><span>Buildings, liability and loss of rent</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="valuables.html"><span class="em"><svg class="ico"><use href="#i-gem"/></svg></span><span><b>Jewellery, art and valuables</b><span>At home and on the move</span></span><svg class="chev"><use href="#i-chev"/></svg></a><a class="tile" href="family-protection.html"><span class="em"><svg class="ico"><use href="#i-health"/></svg></span><span><b>Life and family protection</b><span>Life, critical illness and income</span></span><svg class="chev"><use href="#i-chev"/></svg></a></div>
+</div></section>
+<section class="band mapband"><div class="wrap">
+ <div class="sec-head rv"><h2>Explore where your business is exposed</h2><p class="lede">Choose any part of the building. Each one shows what can go wrong, the cover that responds and the question your board should be asking.</p></div>
+ <div class="mapgrid rv"><div class="scene">   <svg viewBox="0 0 760 500" role="group" aria-label="Choose part of the business to see its risks" id="map">
     <defs>
      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1c33"/><stop offset="1" stop-color="#1d3b61"/></linearGradient>
      <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4a70"/><stop offset="1" stop-color="#1c3656"/></linearGradient>
@@ -362,342 +204,52 @@ footer a:hover{color:#fff}
     <!-- hotspots -->
     <g id="spots"></g>
    </svg>
-   <div class="note" aria-live="polite" id="note"></div>
-   <div class="chips" id="chips" role="group" aria-label="Parts of the business"></div>
-  </div>
+</div><div class="note" aria-live="polite" id="note"></div></div>
+ <div class="chips" id="chips" role="group" aria-label="Parts of the business"></div>
+</div></section>
+<section class="band pillars"><div class="wrap">
+ <div class="sec-head rv"><h2>Why businesses choose an independent broker</h2><p class="lede">An insurer sells its own policies. A broker works for you across the market, and is still there when you need to claim.</p></div>
+ <div class="g3 rv">
+  <div class="card pill"><span class="em"><svg class="ico"><use href="#i-search"/></svg></span><b>Independent</b><p>Advice shaped by your risks, not by one insurer's product range. We compare wordings as well as prices.</p></div>
+  <div class="card pill"><span class="em"><svg class="ico"><use href="#i-doc"/></svg></span><b>Plain English</b><p>Every limit, exclusion and condition explained before you commit, with a one-page summary you can share with your board.</p></div>
+  <div class="card pill"><span class="em"><svg class="ico"><use href="#i-shield"/></svg></span><b>Claims first</b><p>We agree with you in advance what a claim will need and who does what, then lead it when the day comes.</p></div>
  </div>
-</section>
-
-<section class="band" id="solutions">
- <div class="wrap">
-  <div class="sec-head"><h2>Cover built around how your business actually runs</h2><p class="lede">Choose where your exposure sits. Each area lists the covers we review first and what they are for.</p></div>
-  <div class="tabs" role="tablist" id="tabs"></div>
-  <div class="solgrid" id="sol"></div>
+ <div class="route rv"><div class="stop"><div class="pin"><svg class="ico"><use href="#i-search"/></svg></div><h3>Understand</h3><p>We learn how your business makes money, what could stop it, and what contracts and law require of you.</p></div><div class="stop"><div class="pin"><svg class="ico"><use href="#i-doc"/></svg></div><h3>Review</h3><p>We read your current schedules and wordings line by line and show you the gaps, overlaps and outdated sums.</p></div><div class="stop"><div class="pin"><svg class="ico"><use href="#i-globe"/></svg></div><h3>Go to market</h3><p>We present your risk to suitable insurers and negotiate terms, limits and price on your behalf.</p></div><div class="stop"><div class="pin"><svg class="ico"><use href="#i-chat"/></svg></div><h3>Explain</h3><p>You get a plain-English summary of every option: what is covered, what is not, and why we recommend it.</p></div><div class="stop"><div class="pin"><svg class="ico"><use href="#i-shield"/></svg></div><h3>Claims</h3><p>When something happens we lead the claim, prepare the evidence and press the insurer until it is settled.</p></div></div>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="sec-head rv"><h2>Free tools for finance and HR teams</h2><p class="lede">Check your position in minutes. Nothing you enter leaves the page unless you choose to send it.</p></div>
+ <div class="g3">
+  <a class="card rv" href="tools.html#check"><span class="em"><svg class="ico"><use href="#i-gauge"/></svg></span><h3>3-minute cover check</h3><p>Eight board-level questions, a score out of 100 and your biggest gaps.</p><span class="more">Start the check <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+  <a class="card rv" href="tools.html#underinsurance"><span class="em"><svg class="ico"><use href="#i-calc"/></svg></span><h3>Underinsurance calculator</h3><p>See how the average clause could cut a property claim if your sum insured is out of date.</p><span class="more">Run your figures <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+  <a class="card rv" href="tools.html#staff"><span class="em"><svg class="ico"><use href="#i-people"/></svg></span><h3>Staff cover minimums</h3><p>Your group life minimum under the Pension Reform Act 2014 and your NSITF contribution.</p><span class="more">Work it out <svg class="ico"><use href="#i-arrow"/></svg></span></a>
  </div>
-</section>
-
-<section class="band check" id="check">
- <div class="wrap">
-  <div class="sec-head"><h2>The 3-minute cover check</h2><p class="lede">Eight questions a board or finance director should be able to answer without looking anything up. Your score and gaps update as you go; nothing leaves this page unless you choose to send it.</p></div>
-  <div class="ckgrid">
-   <div class="qs" id="qs"></div>
-   <aside class="result" aria-live="polite">
-    <div class="gauge"><svg viewBox="0 0 220 124" id="gsv"></svg><div class="num"><b id="score">0</b><span>out of 100</span></div></div>
-    <p class="verdict" id="verdict"></p>
-    <ul class="gaps" id="gaps"></ul>
-    <a class="btn gold" href="#contact" id="sendcheck">Send my results for a free review</a>
-    <p class="small" id="exmark">The first three answers are examples. Change them to match your business.</p>
-   </aside>
-  </div>
- </div>
-</section>
-
-<section class="band" id="tools">
- <div class="wrap">
-  <div class="sec-head"><h2>Two numbers every finance director should know</h2><p class="lede">Run your own figures. These tools illustrate how cover works in principle; your policy wording always decides.</p></div>
-  <div class="tools">
-   <div class="tool">
-    <div>
-     <h3>Are you underinsured?</h3>
-     <p class="lede">Most property policies carry an average clause: if your sum insured is below the true replacement value, the insurer pays only the same proportion of any loss. Naira devaluation has quietly pushed many businesses into this position.</p>
-     <div class="fields">
-      <div class="field"><label for="si">Sum insured on your schedule</label><div class="money"><span>₦</span><input id="si" inputmode="numeric" value="250,000,000"></div></div>
-      <div class="field"><label for="rv">Cost to rebuild or replace today</label><div class="money"><span>₦</span><input id="rv" inputmode="numeric" value="400,000,000"></div></div>
-      <div class="field"><label for="loss">Size of a loss (for example a fire in one wing)</label><div class="money"><span>₦</span><input id="loss" inputmode="numeric" value="80,000,000"></div></div>
-      <div class="field"><label for="xs">Excess you pay first</label><div class="money"><span>₦</span><input id="xs" inputmode="numeric" value="1,000,000"></div></div>
-     </div>
-    </div>
-    <div class="out">
-     <div><p class="sum">You would receive</p><p class="big" id="paid">₦0</p></div>
-     <div class="bars" id="ubars"></div>
-     <p class="sum" id="usum"></p>
-     <p class="small">Illustration only. Average is applied as loss × (sum insured ÷ replacement value), then the excess is deducted. Wordings differ; some policies apply average only below a set percentage.</p>
-    </div>
-   </div>
-   <div class="tool">
-    <div>
-     <h3>Your staff cover minimums</h3>
-     <p class="lede">Section 4(5) of the Pension Reform Act 2014 requires employers to maintain group life insurance for employees of at least three times annual total emolument. The Employees' Compensation Act 2010 adds an employer contribution of 1% of total monthly payroll to NSITF.</p>
-     <div class="fields">
-      <div class="field"><label for="staff">Number of employees</label><input id="staff" inputmode="numeric" value="45"></div>
-      <div class="field"><label for="emol">Average annual total emolument per employee</label><div class="money"><span>₦</span><input id="emol" inputmode="numeric" value="6,000,000"></div></div>
-     </div>
-    </div>
-    <div class="out">
-     <div><p class="sum">Minimum group life sum assured across your staff</p><p class="big ok" id="glife">₦0</p></div>
-     <div class="bars" id="gbars"></div>
-     <p class="sum" id="gsum"></p>
-     <p class="small">Sources: PenCom guidance on Section 4(5) of the Pension Reform Act 2014; NSITF on the Employees' Compensation Act 2010. Illustration only; confirm what counts as total emolument with your payroll adviser.</p>
-    </div>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="band process" id="how">
- <div class="wrap">
-  <div class="sec-head"><h2>How we work with you</h2><p class="lede">The same discipline for a 10-person firm and a listed company: understand first, place second, and be there at the claim.</p></div>
-  <div class="route" id="route"></div>
- </div>
-</section>
-
-<section class="band" id="sectors">
- <div class="wrap">
-  <div class="sec-head"><h2>Sectors we know well</h2><p class="lede">Every industry has two or three risks that decide whether a bad year is survivable. These are the ones we look for first.</p></div>
-  <div class="sectors" id="secs"></div>
- </div>
-</section>
-
-<section class="band" id="insights" style="padding-top:0">
- <div class="wrap">
-  <div class="sec-head"><h2>Insights</h2><p class="lede">Short, practical notes for boards, finance teams and HR. New insight every weekday on our LinkedIn page.</p></div>
-  <div class="ins" id="ins"></div>
- </div>
-</section>
-
-<section class="band about" id="about">
- <div class="wrap abgrid">
-  <div>
-   <h2>An independent broking house, built on integrity</h2>
-   <p class="lede" style="margin-top:16px">Atonia Insurance Brokers Limited is a Nigerian company registered with the Corporate Affairs Commission. We exist to sit on your side of the table: advising with integrity, negotiating with skill and servicing claims with urgency.</p>
-   <div class="vm">
-    <div><b>Our vision</b><p>To be a trusted, client-first insurance broking house in Nigeria, recognised for placing the right cover with the right underwriter, every time.</p></div>
-    <div><b>Our mission</b><p>We act as an independent, professional intermediary between clients and insurers, advising with integrity, negotiating with skill, and servicing claims with urgency, so that individuals, families, and businesses across Nigeria can protect what matters most with confidence.</p></div>
-   </div>
-   <div class="values">
-    <div><b>Independent</b><p>We represent you to the market. No insurer pays us to recommend its product over another's.</p></div>
-    <div><b>Clear</b><p>Limits, exclusions and conditions explained in plain English before you commit.</p></div>
-    <div><b>Claims-ready</b><p>We agree with you, in advance, what a claim will need and who does what.</p></div>
-    <div><b>Discreet</b><p>Your information is handled under the Nigeria Data Protection Act 2023.</p></div>
-   </div>
-  </div>
-  <div>
-   <table class="kf">
-    <tr><th>Registered name</th><td>Atonia Insurance Brokers Limited</td></tr>
-    <tr><th>RC number</th><td>9558616</td></tr>
-    <tr><th>Registered office</th><td>1 Adeyemo Alakija Street, GRA Ikeja, Lagos</td></tr>
-    <tr><th>Regulator</th><td>National Insurance Commission (NAICOM)</td></tr>
-    <tr><th>Licensing status</th><td>NAICOM No Objection received; broking licence application in progress</td></tr>
-    <tr><th>Focus</th><td>Corporate and specialist risks, employee benefits and private clients</td></tr>
-    <tr><th>Contact</th><td>info@atoniabrokers.com<br>+234 708 535 0152</td></tr>
-   </table>
-  </div>
- </div>
-</section>
-
-<section class="band" id="faq">
- <div class="wrap faq">
-  <div><h2>Questions we're often asked</h2><p class="lede" style="margin-top:14px">Can't see yours? Email info@atoniabrokers.com.</p></div>
-  <div id="faqs"></div>
- </div>
-</section>
-
-<section class="band contact" id="contact">
- <div class="wrap ctgrid">
-  <div>
-   <h2>Book a free cover review</h2>
-   <p class="lede" style="margin-top:16px">Send us your current policy schedule, or simply tell us what keeps you up at night. We aim to reply within one working day with a plain-English view of where you stand.</p>
-   <div class="cdet">
-    <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><b>Email</b><a href="mailto:info@atoniabrokers.com">info@atoniabrokers.com</a></div></div>
-    <div><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>Telephone</b><a href="tel:+2347085350152">+234 708 535 0152</a></div></div>
-    <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Office</b><span>1 Adeyemo Alakija Street, GRA Ikeja, Lagos, Nigeria</span></div></div>
-    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b><span>Monday to Friday, 8.30am to 5.30pm WAT</span></div></div>
-   </div>
-  </div>
-  <form class="form" id="form" novalidate>
-   <div class="row">
-    <div class="field"><label for="fname">Full name</label><input id="fname" autocomplete="name" required></div>
-    <div class="field"><label for="fco">Company</label><input id="fco" autocomplete="organization"></div>
-   </div>
-   <div class="row">
-    <div class="field"><label for="femail">Work email</label><input id="femail" type="email" autocomplete="email" required></div>
-    <div class="field"><label for="fphone">Phone</label><input id="fphone" type="tel" autocomplete="tel"></div>
-   </div>
-   <div class="row">
-    <div class="field"><label for="ftopic">What would you like to review?</label><select id="ftopic"><option>Whole business programme</option><option>Directors' and officers' liability</option><option>Cyber and crime</option><option>Property and business interruption</option><option>Group life and staff benefits</option><option>Professional indemnity and liability</option><option>Home, landlord or private client</option><option>Something else</option></select></div>
-    <div class="field"><label for="frenew">Next renewal date</label><input id="frenew" type="month"></div>
-   </div>
-   <div class="field"><label for="fmsg">Anything we should know</label><textarea id="fmsg"></textarea></div>
-   <label class="chk"><input type="checkbox" id="fconsent"><span>I agree that Atonia may use these details to respond to my enquiry, in line with the Nigeria Data Protection Act 2023.</span></label>
-   <p class="err" id="ferr" role="alert"></p>
-   <button class="btn gold" type="submit">Prepare my request</button>
-   <div class="sent" id="sent">
-    <b>Your request is ready to send.</b>
-    <span>Open it in your email app, or copy it and send it to info@atoniabrokers.com.</span>
-    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn gold" id="mailto" href="#">Open in email</a><button class="btn line" type="button" id="copy">Copy text</button></div>
-    <pre id="pre"></pre>
-   </div>
-  </form>
- </div>
-</section>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="sec-head rv"><h2>Sectors we know well</h2><p class="lede">Every industry has two or three risks that decide whether a bad year is survivable. These are the ones we look for first.</p></div>
+ <div class="sectors rv"><div class="sector"><h3>Fintech and payments</h3><p>Cyber, social-engineering fraud, professional indemnity, D&amp;O for investor-backed boards.</p></div><div class="sector"><h3>Oil, gas and energy services</h3><p>Contractors&#x27; all risks, plant, employers&#x27; liability and marine cargo for equipment.</p></div><div class="sector"><h3>Construction and real estate</h3><p>Contract works, plant, third-party liability and loss of rent for completed stock.</p></div><div class="sector"><h3>Manufacturing and FMCG</h3><p>Fire and business interruption, stock, goods in transit and product liability.</p></div><div class="sector"><h3>Professional services</h3><p>Professional indemnity, cyber, D&amp;O and staff benefits that retain talent.</p></div><div class="sector"><h3>Healthcare and pharmacy</h3><p>Medical malpractice, property, cold-chain stock and group health.</p></div><div class="sector"><h3>Education</h3><p>Public liability, pupils&#x27; personal accident, property and staff group life.</p></div><div class="sector"><h3>Logistics and distribution</h3><p>Goods in transit, fleet motor, warehouse property and employers&#x27; liability.</p></div></div>
+</div></section>
+<section class="band claimband"><div class="wrap rv"><div><h2>Something happened? Start here.</h2><p>Our claims centre walks you through the first 24 hours, the documents insurers ask for, and what happens next.</p></div><a class="btn" href="claims.html">Go to the claims centre <svg><use href="#i-arrow"/></svg></a></div></section>
+<section class="band"><div class="wrap">
+ <div class="sec-head rv"><h2>Latest insight</h2><p class="lede">Short, practical notes for boards, finance teams and HR. A new insight every weekday on our LinkedIn, Facebook and Instagram.</p></div>
+ <div class="g3"><article class="post rv"><span class="k">Property</span><h3>Why a naira-era sum insured can halve your claim</h3><p>If your buildings and stock were valued when the naira was stronger, the average clause may now reduce every claim you make.</p><details><summary>Read the three points</summary><ol><li>Ask for a fresh replacement-cost valuation, including imported plant and materials.</li><li>Check whether your policy applies average, and at what threshold.</li><li>Insure business interruption on gross profit for a realistic indemnity period, often 12 to 18 months.</li></ol></details></article><article class="post rv"><span class="k">People</span><h3>Group life: three questions HR should answer this quarter</h3><p>Group life is a legal duty for most employers, and gaps usually appear at onboarding and promotion.</p><details><summary>Read the three points</summary><ol><li>Are new joiners covered from their first day, without waiting for renewal?</li><li>Does the sum assured follow pay rises during the year?</li><li>Is there a free cover limit, and do senior staff above it need medical evidence?</li></ol></details></article><article class="post rv"><span class="k">Cyber</span><h3>The five-minute fraud that cyber policies are built for</h3><p>A spoofed email asking finance to change a supplier&#x27;s bank details is one of the most common ways businesses lose money.</p><details><summary>Read the three points</summary><ol><li>Confirm every change of bank details by phone, on a number you already hold.</li><li>Check whether your policy covers social-engineering fraud, and its sub-limit.</li><li>Know your NDPA 2023 duties if personal data is involved.</li></ol></details></article></div>
+ <p style="margin-top:24px"><a class="btn line" href="insights.html">All insights <svg class="ico"><use href="#i-arrow"/></svg></a></p>
+</div></section>
 </main>
-
-<footer class="band">
- <div class="wrap">
-  <div class="fgrid">
-   <div><a class="logo" href="#home" style="color:#fff"><svg><use href="#shield"/></svg><span><b>ATONIA</b><small>INSURANCE BROKERS</small></span></a><p style="margin-top:16px;max-width:36ch">Independent insurance broking for Nigerian businesses, boards and families.</p></div>
-   <div><h4>Solutions</h4><ul><li><a href="#solutions">Boards and governance</a></li><li><a href="#solutions">Fintech and financial services</a></li><li><a href="#solutions">Property and assets</a></li><li><a href="#solutions">People and benefits</a></li></ul></div>
-   <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#how">How we work</a></li><li><a href="#insights">Insights</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-   <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/company/atonia-insurance-brokers/">LinkedIn</a></li><li><a href="https://www.facebook.com/profile.php?id=61597031224452">Facebook</a></li><li><a href="https://www.instagram.com/atoniainsurancebrokers/">Instagram</a></li><li><a href="mailto:info@atoniabrokers.com">info@atoniabrokers.com</a></li></ul></div>
-  </div>
-  <div class="legal">
-   <p>Atonia Insurance Brokers Limited, RC 9558616. Registered office: 1 Adeyemo Alakija Street, GRA Ikeja, Lagos, Nigeria.</p>
-   <p>Atonia is completing its licensing as an insurance broker with the National Insurance Commission (NAICOM). Until a licence is issued, Atonia does not arrange, place or sell insurance. Information on this website is general guidance, not advice for your circumstances; policy wordings decide what is covered.</p>
-   <p>© <span id="yr">2026</span> Atonia Insurance Brokers Limited. Personal data is handled under the Nigeria Data Protection Act 2023.</p>
-  </div>
+<footer class="band"><div class="wrap">
+ <div class="fgrid">
+  <div><a class="logo" href="index.html"><svg><use href="#shield"/></svg><span><b>ATONIA</b><small>INSURANCE BROKERS</small></span></a><p style="margin-top:16px;max-width:36ch">Independent insurance broking for Nigerian businesses, boards and families.</p><p style="margin-top:14px">info@atoniabrokers.com<br>+234 708 535 0152</p></div>
+  <div><h4>Business</h4><ul><li><a href="directors-officers.html">Directors&#x27; and officers&#x27; liability</a></li><li><a href="crime-fidelity.html">Crime and fidelity</a></li><li><a href="cyber.html">Cyber insurance</a></li><li><a href="professional-indemnity.html">Professional indemnity</a></li><li><a href="liability.html">Public, products and employers&#x27; liability</a></li><li><a href="property.html">Property and business interruption</a></li><li><a href="construction.html">Contractors&#x27; all risks and plant</a></li><li><a href="transit-motor.html">Goods in transit, cargo and fleet</a></li><li><a href="group-life.html">Group life assurance</a></li><li><a href="group-health.html">Group health and personal accident</a></li><li><a href="key-person.html">Key person cover</a></li></ul></div>
+  <div><h4>Private clients</h4><ul><li><a href="home.html">Home buildings and contents</a></li><li><a href="landlords.html">Landlords insurance</a></li><li><a href="valuables.html">Jewellery, art and valuables</a></li><li><a href="family-protection.html">Life and family protection</a></li></ul></div>
+  <div><h4>Help</h4><ul><li><a href="claims.html">Claims centre</a></li><li><a href="tools.html">Tools</a></li><li><a href="insights.html">Insights</a></li><li><a href="about.html#faq">FAQ</a></li><li><a href="contact.html">Contact us</a></li></ul></div>
+  <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/company/atonia-insurance-brokers/">LinkedIn</a></li><li><a href="https://www.facebook.com/profile.php?id=61597031224452">Facebook</a></li><li><a href="https://www.instagram.com/atoniainsurancebrokers/">Instagram</a></li></ul></div>
  </div>
-</footer>
-
-<script>
-{
-const $=s=>document.querySelector(s);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const naira=n=>'₦'+Math.round(n).toLocaleString('en-GB');
-const num=v=>{const n=parseFloat(String(v).replace(/[^0-9.]/g,''));return isFinite(n)?n:0};
-$('#yr').textContent=new Date().getFullYear();
-
-/* menu */
-const menu=$('#menu'),links=$('#links');
-menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
-links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
-
-/* scene details drawn in loops */
-let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-$('#stars').innerHTML=Array.from({length:46},()=>`<circle cx="${(rnd()*760).toFixed(1)}" cy="${(rnd()*200).toFixed(1)}" r="${(rnd()*1.3+.4).toFixed(2)}"/>`).join('');
-$('#racks').innerHTML=[0,1,2,3,4].map(i=>{const x=224+i*44;return `<rect x="${x}" y="166" width="30" height="60" rx="2" fill="#0f2341" stroke="#3b5d86"/>`+[0,1,2,3,4,5].map(j=>`<rect x="${x+5}" y="${172+j*9}" width="20" height="4" fill="#2f527c"/><circle cx="${x+23}" cy="${174+j*9}" r="1.6" fill="${(i+j)%3?'#6fd39c':'#c9a45c'}"/>`).join('')}).join('');
-$('#desks').innerHTML=[0,1,2,3].map(i=>{const x=222+i*58;return `<circle cx="${x+18}" cy="${266}" r="7" fill="#e8edf3"/><rect x="${x+9}" y="274" width="18" height="26" rx="6" fill="#e8edf3"/><rect x="${x}" y="286" width="48" height="6" fill="#c9a45c"/><rect x="${x+28}" y="268" width="18" height="14" rx="1.5" fill="#0f2341" stroke="#7d99bd"/><rect x="${x+6}" y="292" width="3" height="16" fill="#a9812f"/><rect x="${x+40}" y="292" width="3" height="16" fill="#a9812f"/>`}).join('');
-$('#boxes').innerHTML=[[214,436],[248,436],[282,436],[214,404],[248,404],[231,372]].filter(b=>b[1]>396).map(b=>`<rect x="${b[0]}" y="${b[1]}" width="32" height="32" fill="#a9812f"/><rect x="${b[0]}" y="${b[1]}" width="32" height="6" fill="#d4af6a"/><rect x="${b[0]+14}" y="${b[1]}" width="4" height="32" fill="#8a6825"/>`).join('')+'<rect x="208" y="466" width="116" height="4" fill="#6b5320"/>';
-$('#door').innerHTML=Array.from({length:8},(_,i)=>`<rect x="362" y="${408+i*8}" width="88" height="4"/>`).join('');
-$('#mast').innerHTML=Array.from({length:18},(_,i)=>`<line x1="638" y1="${110+i*20}" x2="648" y2="${120+i*20}"/>`).join('');
-
-const RISK={
- board:{n:'Boardroom',x:378,y:96,t:'Directors and officers',p:'Directors can be pursued personally for decisions made on the company’s behalf: by shareholders, regulators, creditors, lenders or employees.',c:["Directors' and officers' liability (D&O)",'Management liability, including employment practices','Crime and employee fidelity'],a:'Would your directors’ personal assets be protected if a regulator or shareholder acted tomorrow?',sol:'board'},
- data:{n:'Data room',x:420,y:176,t:'Data, systems and payments',p:'Ransomware or a convincing fake payment instruction can stop trading in hours, and a personal data breach brings duties under the Nigeria Data Protection Act 2023.',c:['Cyber: incident response, data liability and business interruption','Social-engineering and funds-transfer fraud','Technology professional indemnity'],a:'If your systems went down at 9am on Monday, who would you call first?',sol:'fin'},
- office:{n:'Staff',x:250,y:256,t:'Your people',p:'Your staff are your business. Group life of at least three times annual total emolument is a legal duty under the Pension Reform Act 2014, and health cover is now a deciding factor for good hires.',c:['Group life assurance','Group health and HMO plans','Group personal accident, 24-hour','Key person cover'],a:'Does every new hire join your group life scheme from day one?',sol:'people'},
- rec:{n:'Clients',x:300,y:338,t:'Advice, clients and visitors',p:'A missed deadline, flawed advice or a visitor’s fall can produce a claim many times the size of the fee you earned.',c:['Professional indemnity','Public and products liability',"Employers' liability",'Legal expenses'],a:'Do your client contracts require cover you have actually confirmed you hold?',sol:'pro'},
- stock:{n:'Premises',x:300,y:420,t:'Premises, stock and income',p:'Fire, flood and burglary damage the building, but the larger loss is often the months you cannot trade. Sums insured set before the naira moved may now be far too low.',c:['Fire and special perils, commercial property','Business interruption (loss of profits)','Burglary and money','Equipment breakdown'],a:'When was your sum insured last revalued at today’s replacement cost?',sol:'prop'},
- van:{n:'Transit',x:522,y:418,t:'Goods and vehicles on the move',p:'Stock in transit and company vehicles face accident, theft and hijack risk on every journey, and third-party motor cover is compulsory by law.',c:['Goods in transit','Motor fleet, including compulsory third party','Marine cargo for imports'],a:'Is your stock covered between your warehouse and your customer’s door?',sol:'prop'},
- site:{n:'Projects',x:664,y:270,t:'Projects and construction',p:'Works can be damaged before handover, plant can be stolen, and contractors face claims from neighbours and the public.',c:["Contractors' all risks",'Plant and equipment all risks','Third-party liability for works'],a:'Who carries the risk of the works until handover: you or your contractor?',sol:'prop'},
- home:{n:'Home',x:98,y:362,t:'Home, family and property income',p:'High-value homes, rental property and valuables need cover that reflects today’s rebuild costs, rental income and the people who depend on you.',c:['Home buildings and contents','Landlords, including loss of rent','Jewellery, art and valuables','Life and critical illness for the family'],a:'If your home were damaged, would the payout rebuild it at today’s prices?',sol:'priv'}
-};
-const keys=Object.keys(RISK);let cur='board';
-$('#spots').innerHTML=keys.map(k=>{const r=RISK[k];return `<g class="hs" data-k="${k}" tabindex="0" role="button" aria-label="${esc(r.t)}"><circle class="ring" cx="${r.x}" cy="${r.y}" r="13"/><circle class="dot" cx="${r.x}" cy="${r.y}" r="13"/><text x="${r.x}" y="${r.y+4}">+</text></g>`}).join('');
-$('#chips').innerHTML=keys.map(k=>`<button class="chip" data-k="${k}" aria-pressed="false">${esc(RISK[k].n)}</button>`).join('');
-const show=k=>{cur=k;const r=RISK[k];
- document.querySelectorAll('.hs').forEach(g=>g.classList.toggle('on',g.dataset.k===k));
- document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
- $('#note').innerHTML=`<div><h3>${esc(r.t)}</h3><p>${esc(r.p)}</p></div><ul>${r.c.map(c=>`<li>${esc(c)}</li>`).join('')}</ul><p class="ask">${esc(r.a)}</p>`;};
-$('#spots').addEventListener('click',e=>{const g=e.target.closest('.hs');if(g)show(g.dataset.k)});
-$('#spots').addEventListener('keydown',e=>{const g=e.target.closest('.hs');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(g.dataset.k)}});
-$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)show(b.dataset.k)});
-show('board');
-
-/* solutions */
-const SOL=[
- {k:'board',n:'Boards and governance',h:'Protecting the people who lead',p:'Boards in Nigeria carry growing personal exposure from regulators, lenders and shareholders. We make sure the company, and the individuals around the table, are properly protected.',w:'Chairs, company secretaries, CFOs, non-executive directors',c:[["Directors' and officers' liability","Defence costs and damages when directors and officers are pursued personally for decisions made in their role.",'Often first priority for boards'],['Management liability','Combines D&O with corporate legal liability and employment practices liability in one programme.','For growing companies'],['Crime and fidelity','Theft, fraud and dishonesty by employees or third parties, including forged instruments.','Finance-led businesses'],['Pension trustee liability','Protects trustees of company pension or benefit arrangements against claims of breach of duty.','Employers with schemes']]},
- {k:'fin',n:'Fintech and financial services',h:'Cover for businesses that move money and data',p:'Fintechs, payment businesses, lenders and asset managers face a concentrated mix of cyber, fraud, professional and regulatory risk. We put it into one coherent programme.',w:'Fintechs, PSPs, lenders, asset and wealth managers',c:[['Cyber insurance','Breach response, forensic and legal costs, data liability, extortion and loss of income after a cyber event.','Essential where data is held'],['Financial institutions PI','Claims alleging negligent advice, service failures or errors in financial services.','Regulated activity'],['Social-engineering fraud','Losses from fake payment instructions, invoice fraud and impersonation of executives.','Finance teams'],['Technology PI','Claims from clients when your platform, code or service fails to perform as promised.','Software and platforms']]},
- {k:'pro',n:'Professional firms',h:'When your advice is your product',p:'Law, accounting, consulting, engineering, recruitment and marketing firms all sell judgement. One claim can outweigh years of fees; the right wording keeps it contained.',w:'Partners, practice managers, consultancies',c:[['Professional indemnity','Defence and compensation when a client alleges negligence, error or omission in your work.','Often a contract requirement'],['Public and products liability','Injury or damage to third parties arising from your premises, activities or products.','Client-facing firms'],["Employers' liability","Claims from employees for injury or illness suffered at work, beyond statutory compensation.",'All employers'],['Legal expenses','Legal costs for contract disputes, employment tribunals and tax investigations.','Smaller firms']]},
- {k:'prop',n:'Property and assets',h:'Buildings, stock, income and projects',p:'Physical loss is where underinsurance bites hardest. We test sums insured against today’s replacement costs and make sure income, not just bricks, is protected.',w:'Manufacturers, distributors, landlords, developers',c:[['Fire and special perils','Buildings, plant, stock and contents against fire, flood, storm and other named perils.','Core property cover'],['Business interruption','Lost gross profit and extra costs while you recover from insured damage.','Often missing'],["Contractors' all risks",'Physical loss or damage to contract works, materials and plant until handover.','Construction projects'],['Goods in transit and marine cargo','Stock moving by road, sea or air, from supplier to warehouse to customer.','Importers and distributors']]},
- {k:'people',n:'People and benefits',h:'Benefits that protect staff and keep them',p:'Statutory duties set the floor; good benefits help you hire and keep the people you need. We design, benchmark and administer schemes with HR and finance.',w:'HR directors, CFOs, founders',c:[['Group life assurance','A lump sum to the family of an employee who dies in service, at least three times annual total emolument.','Legal requirement'],['Group health','Hospital and outpatient care through insurers or HMOs, with limits matched to your workforce.','Retention priority'],['Group personal accident','Death and disability benefits for accidents at work or outside it, 24 hours a day.','Field and travel staff'],['Key person cover','Protects the business against the financial impact of losing a critical individual.','Founder-led companies']]},
- {k:'priv',n:'Private clients',h:'For families, homes and what you have built',p:'Successful families often hold complex assets in Nigeria and abroad. We bring the same rigour to your home, property income and family protection as to a corporate programme.',w:'Business owners, executives, landlords, diaspora families',c:[['Home and contents','High-value buildings and contents cover at today’s rebuild and replacement costs.','Primary residences'],['Landlords','Buildings, liability and loss of rent for single properties and portfolios.','Rental income'],['Valuables','Jewellery, watches, art and collections, at home and in transit.','Specified items'],['Family protection','Life, critical illness and income protection to keep the family secure.','Breadwinners']]}
-];
-let tab='board';
-$('#tabs').innerHTML=SOL.map(s=>`<button class="tab" role="tab" id="t-${s.k}" data-k="${s.k}" aria-selected="false" aria-controls="sol">${esc(s.n)}</button>`).join('');
-const showSol=k=>{tab=k;const s=SOL.find(x=>x.k===k);
- document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
- $('#sol').setAttribute('aria-labelledby','t-'+k);
- $('#sol').innerHTML=`<div class="solintro"><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p><p class="who"><b>Typically for:</b> ${esc(s.w)}</p><p style="margin-top:20px"><a class="btn line" href="#contact">Review this area with us</a></p></div><div class="covers">${s.c.map(c=>`<div class="cover"><h4>${esc(c[0])}</h4><p>${esc(c[1])}</p><span class="tag">${esc(c[2])}</span></div>`).join('')}</div>`;};
-$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showSol(b.dataset.k)});
-$('#tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=SOL.findIndex(s=>s.k===tab),n=(i+(e.key==='ArrowRight'?1:-1)+SOL.length)%SOL.length;showSol(SOL[n].k);document.getElementById('t-'+SOL[n].k).focus()});
-showSol('board');
-
-/* cover check */
-const Q=[
- {q:'Do your directors have D&O cover that protects them personally?',s:'Directors and officers liability',g:'Directors exposed personally',c:"D&O liability",w:14},
- {q:'Has your property sum insured been revalued in the last 12 months?',s:'Exchange-rate moves can leave older sums far too low',g:'Likely underinsured on property',c:'Revaluation and fire cover review',w:14},
- {q:'Does every employee have group life cover of at least 3 times annual total emolument?',s:'Pension Reform Act 2014, section 4(5)',g:'Group life below the legal minimum',c:'Group life assurance',w:14},
- {q:'Are your NSITF Employees’ Compensation contributions up to date?',s:'1% of total monthly payroll',g:'Statutory compensation not in order',c:'NSITF compliance check',w:10},
- {q:'Would a policy pay your lost profits if you could not trade for three months?',s:'Business interruption',g:'No income protection after a loss',c:'Business interruption',w:13},
- {q:'Does your cyber cover include breach response and fake payment instructions?',s:'Cyber and social-engineering fraud',g:'Exposed to cyber and payment fraud',c:'Cyber and crime',w:13},
- {q:'Have you confirmed you hold every insurance your client contracts require?',s:'Professional indemnity and liability clauses',g:'Possible breach of contract terms',c:'Contract insurance review',w:11},
- {q:'Do you know exactly what documents your insurer needs on day one of a claim?',s:'Claims readiness',g:'Claim could be delayed or reduced',c:'Claims protocol',w:11}
-];
-const ans=['y','u','n',null,null,null,null,null];
-$('#qs').innerHTML=Q.map((x,i)=>`<div class="q"><p>${esc(x.q)}<small>${esc(x.s)}</small></p><div class="seg" role="group" aria-label="Answer">${[['y','Yes'],['u','Not sure'],['n','No']].map(o=>`<button type="button" data-i="${i}" data-v="${o[0]}" aria-pressed="false">${o[1]}</button>`).join('')}</div></div>`).join('');
-const arc=(p)=>{const a=Math.PI*(1-p),r=92,cx=110,cy=112;return [cx+r*Math.cos(a),cy-r*Math.sin(a)]};
-const renderCheck=()=>{
- document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',ans[b.dataset.i]===b.dataset.v));
- const done=ans.filter(Boolean).length;
- const sc=Math.round(Q.reduce((t,x,i)=>t+(ans[i]==='y'?x.w:ans[i]==='u'?x.w*.35:0),0));
- $('#score').textContent=done?sc:'–';
- const p=Math.max(.001,Math.min(1,sc/100)),[ex,ey]=arc(p);
- const col=sc>=75?'#6fd39c':sc>=45?'#e9c46a':'#f08f7c';
- $('#gsv').innerHTML=`<path d="M18 112 A92 92 0 0 1 202 112" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="14" stroke-linecap="round"/>${done?`<path d="M18 112 A92 92 0 0 1 ${ex.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="${col}" stroke-width="14" stroke-linecap="round"/>`:''}`;
- $('#verdict').textContent=!done?'Answer the questions to see your score':done<Q.length?`${Q.length-done} question${Q.length-done===1?'':'s'} to go`:sc>=75?'Well protected, with a few things to confirm':sc>=45?'Some important gaps to close':'Significant gaps to address soon';
- const gaps=Q.map((x,i)=>({x,a:ans[i]})).filter(o=>o.a==='n'||o.a==='u').sort((a,b)=>(a.a==='n'?0:1)-(b.a==='n'?0:1)||b.x.w-a.x.w).slice(0,4);
- $('#gaps').innerHTML=gaps.length?gaps.map(o=>`<li><b>${esc(o.x.g)}</b><span>${o.a==='n'?'Gap':'To confirm'}: ${esc(o.x.c)}</span></li>`).join(''):`<li><b>No gaps flagged yet</b><span>Answer "No" or "Not sure" where it applies.</span></li>`;
-};
-$('#qs').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;ans[b.dataset.i]=b.dataset.v;$('#exmark').textContent='Your answers stay on this page unless you send them.';renderCheck()});
-renderCheck();
-$('#sendcheck').addEventListener('click',()=>{const lines=Q.map((x,i)=>`- ${x.q} ${ans[i]==='y'?'Yes':ans[i]==='u'?'Not sure':ans[i]==='n'?'No':'Not answered'}`).join('\n');$('#fmsg').value=`Cover check score: ${$('#score').textContent}/100\n${lines}`;$('#ftopic').value='Whole business programme'});
-
-/* money inputs */
-const fmt=el=>{const n=num(el.value);el.value=n?n.toLocaleString('en-GB'):''};
-document.querySelectorAll('.money input,#staff').forEach(el=>{el.addEventListener('input',()=>{calcU();calcG()});el.addEventListener('blur',()=>fmt(el))});
-const bars=(rows,max)=>rows.map(r=>`<div class="bar"><span>${esc(r[0])}</span><i class="${r[2]||''}" style="width:${max?Math.max(1,r[1]/max*100):1}%"></i><b>${naira(r[1])}</b></div>`).join('');
-const calcU=()=>{const si=num($('#si').value),rv=num($('#rv').value),loss=num($('#loss').value),xs=num($('#xs').value);
- const ratio=rv>0?Math.min(1,si/rv):1,gross=Math.min(loss*ratio,si),paid=Math.max(0,gross-xs),short=Math.max(0,loss-paid);
- $('#paid').textContent=naira(paid);$('#paid').className='big '+(ratio<1?'bad':'ok');
- $('#ubars').innerHTML=bars([['Your loss',loss,''],['Insurer pays',paid,'g'],['You bear',short,'r']],loss);
- $('#usum').innerHTML=rv>0&&ratio<1?`You are insured for <b>${Math.round(ratio*100)}%</b> of replacement value, so about <b>${naira(short)}</b> of this loss would fall on the business. Raising the sum insured to <b>${naira(rv)}</b> removes the average penalty.`:`Your sum insured meets the replacement value, so average would not apply. You bear only the excess of <b>${naira(Math.min(xs,loss))}</b>.`;};
-const calcG=()=>{const st=num($('#staff').value),em=num($('#emol').value),pay=st*em,gl=pay*3,ns=pay/12*.01;
- $('#glife').textContent=naira(gl);
- $('#gbars').innerHTML=bars([['Annual payroll',pay,''],['Group life minimum',gl,'g']],gl)+`<div class="bar"><span>NSITF a month</span><i class="r" style="width:${gl?Math.max(1,ns/gl*100):1}%"></i><b>${naira(ns)}</b></div>`;
- $('#gsum').innerHTML=st&&em?`For <b>${st.toLocaleString('en-GB')}</b> employees on an average of <b>${naira(em)}</b> a year, each employee needs life cover of at least <b>${naira(em*3)}</b>. Your NSITF contribution would be about <b>${naira(ns)}</b> a month (<b>${naira(ns*12)}</b> a year).`:'Enter your headcount and average emolument.';};
-calcU();calcG();
-
-/* process */
-const ICON={d:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',r:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',m:'<path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="8"/>',e:'<path d="M4 6h16v10H8l-4 4z"/>',c:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>'};
-const STEPS=[['d','Understand','We learn how your business makes money, what could stop it, and what contracts and law require of you.'],['r','Review','We read your current schedules and wordings line by line and show you the gaps, overlaps and outdated sums.'],['m','Go to market','We present your risk to suitable insurers and negotiate terms, limits and price on your behalf.'],['e','Explain','You get a plain-English summary of every option: what is covered, what is not, and why we recommend it.'],['c','Claims','When something happens we lead the claim, prepare the evidence and press the insurer until it is settled.']];
-$('#route').innerHTML=STEPS.map(s=>`<div class="stop"><div class="pin"><svg viewBox="0 0 24 24">${ICON[s[0]]}</svg></div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p></div>`).join('');
-
-/* sectors */
-const SEC=[['Fintech and payments','Cyber, social-engineering fraud, professional indemnity, D&O for investor-backed boards.'],['Oil, gas and energy services','Contractors’ all risks, plant, employers’ liability and marine cargo for equipment.'],['Construction and real estate','Contract works, plant, third-party liability and loss of rent for completed stock.'],['Manufacturing and FMCG','Fire and business interruption, stock, goods in transit and product liability.'],['Professional services','Professional indemnity, cyber, D&O and staff benefits that retain talent.'],['Healthcare and pharmacy','Medical malpractice, property, stock in cold chain and group health.'],['Education','Public liability, pupils’ personal accident, property and staff group life.'],['Logistics and distribution','Goods in transit, fleet motor, warehouse property and employers’ liability.']];
-$('#secs').innerHTML=SEC.map(s=>`<div class="sector"><h3>${esc(s[0])}</h3><p><b>Key risks:</b> ${esc(s[1])}</p></div>`).join('');
-
-/* insights */
-const INS=[
- ['Property','Why a naira-era sum insured can halve your claim','If your buildings and stock were valued when the naira was stronger, the average clause may now reduce every claim you make.',['Ask for a fresh replacement-cost valuation, including imported plant and materials.','Check whether your policy applies average, and at what threshold.','Insure business interruption on gross profit for a realistic indemnity period, often 12 to 18 months.']],
- ['People','Group life: the three questions HR should answer this quarter','Group life is a legal duty for most employers, and gaps usually appear at onboarding and promotion.',['Are new joiners covered from their first day, without waiting for renewal?','Does the sum assured follow pay rises during the year?','Is there a "free cover limit", and do senior staff above it need medical evidence?']],
- ['Cyber','The five-minute fraud that cyber policies are built for','A spoofed email asking finance to change a supplier’s bank details is one of the most common ways businesses lose money.',['Confirm every change of bank details by phone, on a number you already hold.','Check whether your policy covers social-engineering fraud, and its sub-limit.','Know your NDPA 2023 duties if personal data is involved.']],
- ['Boards','What D&O cover is, and what it is not','D&O protects individual directors and officers; it is not cover for the company’s own trading losses.',['It usually pays defence costs as they arise, which is often what matters most.','Fines and penalties may be excluded where the law does not allow them to be insured.','Check that past, present and future directors are all covered, including non-executives.']]
-];
-$('#ins').innerHTML=INS.map(i=>`<article class="post"><span class="k">${esc(i[0])}</span><h3>${esc(i[1])}</h3><p>${esc(i[2])}</p><details><summary>Read the three points</summary><div><ol>${i[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div></details></article>`).join('');
-
-/* faq */
-const FAQ=[
- ['What does an insurance broker do?','A broker represents you, the client, rather than any insurer. We assess your risks, review your current cover, approach suitable insurers, negotiate terms and help you through claims.'],
- ['How are brokers paid?','In Nigeria brokers are usually paid a commission by the insurer from the premium, so you do not normally pay a separate fee. Where a fee applies, we agree it with you in writing before any work starts.'],
- ['Is Atonia licensed?','Atonia Insurance Brokers Limited has received a No Objection from the National Insurance Commission (NAICOM) and is completing its application for a broking licence. Until the licence is issued we do not arrange, place or sell insurance; we share information and reviews only.'],
- ['Can you work with the insurers we already use?','Yes. Being independent means we can work with your current insurers or approach others. Our aim is the right cover on the right terms, not moving you for the sake of it.'],
- ['Do you help with claims?','Claims are where a broker earns its keep. We help you prepare evidence, deal with the insurer and loss adjuster, and press for a fair and timely settlement.'],
- ['How do you handle our information?','We collect only what we need to review your cover, keep it secure and use it only for that purpose, in line with the Nigeria Data Protection Act 2023.']
-];
-$('#faqs').innerHTML=FAQ.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
-
-/* contact form */
-$('#form').addEventListener('submit',e=>{e.preventDefault();
- const n=$('#fname').value.trim(),em=$('#femail').value.trim();
- if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){$('#ferr').textContent='Please add your name and a valid email address.';return}
- if(!$('#fconsent').checked){$('#ferr').textContent='Please tick the consent box so we can reply.';return}
- $('#ferr').textContent='';
- const body=`Name: ${n}\nCompany: ${$('#fco').value.trim()}\nEmail: ${em}\nPhone: ${$('#fphone').value.trim()}\nArea to review: ${$('#ftopic').value}\nNext renewal: ${$('#frenew').value}\n\n${$('#fmsg').value.trim()}`;
- $('#pre').textContent=body;
- $('#mailto').href='mailto:info@atoniabrokers.com?subject='+encodeURIComponent('Cover review request: '+($('#fco').value.trim()||n))+'&body='+encodeURIComponent(body);
- $('#sent').classList.add('show');$('#sent').scrollIntoView({block:'nearest'});
-});
-$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('To: info@atoniabrokers.com\n\n'+$('#pre').textContent);$('#copy').textContent='Copied'}catch(_){$('#copy').textContent='Select the text below to copy'}});
-}
-</script>
+ <div class="legal">
+  <p>Atonia Insurance Brokers Limited, RC 9558616. Registered office: 1 Adeyemo Alakija Street, GRA Ikeja, Lagos, Nigeria.</p>
+  <p>Atonia is completing its licensing as an insurance broker with the National Insurance Commission (NAICOM). Until a licence is issued, Atonia does not arrange, place or sell insurance. Information on this website is general guidance, not advice for your circumstances; policy wordings decide what is covered.</p>
+  <p>© <span id="yr">2026</span> Atonia Insurance Brokers Limited. Personal data is handled under the Nigeria Data Protection Act 2023.</p>
+ </div>
+</div></footer>
+<div class="sticky"><a class="btn gold" href="contact.html">Request a review</a><a class="btn" style="background:#10243E;color:#fff" href="claims.html">Claims</a></div><script type="application/json" id="riskdata">{"board": {"n": "Boardroom", "x": 378, "y": 96, "t": "Directors and officers", "p": "Directors can be pursued personally for decisions made on the company's behalf: by shareholders, regulators, creditors, lenders or employees.", "c": ["Directors' and officers' liability (D&O)", "Management liability", "Crime and employee fidelity"], "a": "Would your directors' personal assets be protected if a regulator or shareholder acted tomorrow?", "href": "directors-officers.html"}, "data": {"n": "Data room", "x": 420, "y": 176, "t": "Data, systems and payments", "p": "Ransomware or a convincing fake payment instruction can stop trading in hours, and a personal data breach brings duties under the Nigeria Data Protection Act 2023.", "c": ["Cyber: incident response, data liability and downtime", "Social-engineering and funds-transfer fraud", "Technology professional indemnity"], "a": "If your systems went down at 9am on Monday, who would you call first?", "href": "cyber.html"}, "office": {"n": "Staff", "x": 250, "y": 256, "t": "Your people", "p": "Group life of at least three times annual total emolument is a legal duty under the Pension Reform Act 2014, and health cover is now a deciding factor for good hires.", "c": ["Group life assurance", "Group health and HMO plans", "Group personal accident, 24-hour", "Key person cover"], "a": "Does every new hire join your group life scheme from day one?", "href": "group-life.html"}, "rec": {"n": "Clients", "x": 300, "y": 338, "t": "Advice, clients and visitors", "p": "A missed deadline, flawed advice or a visitor's fall can produce a claim many times the size of the fee you earned.", "c": ["Professional indemnity", "Public and products liability", "Employers' liability", "Legal expenses"], "a": "Do your client contracts require cover you have actually confirmed you hold?", "href": "professional-indemnity.html"}, "stock": {"n": "Premises", "x": 300, "y": 420, "t": "Premises, stock and income", "p": "Fire, flood and burglary damage the building, but the larger loss is often the months you cannot trade. Sums insured set before the naira moved may now be far too low.", "c": ["Fire and special perils, commercial property", "Business interruption (loss of profits)", "Burglary and money", "Equipment breakdown"], "a": "When was your sum insured last revalued at today's replacement cost?", "href": "property.html"}, "van": {"n": "Transit", "x": 522, "y": 418, "t": "Goods and vehicles on the move", "p": "Stock in transit and company vehicles face accident, theft and hijack risk on every journey, and third-party motor cover is required by law.", "c": ["Goods in transit", "Motor fleet, including third-party cover", "Marine cargo for imports"], "a": "Is your stock covered between your warehouse and your customer's door?", "href": "transit-motor.html"}, "site": {"n": "Projects", "x": 664, "y": 270, "t": "Projects and construction", "p": "Works can be damaged before handover, plant can be stolen, and contractors face claims from neighbours and the public.", "c": ["Contractors' all risks", "Plant and equipment all risks", "Third-party liability for works"], "a": "Who carries the risk of the works until handover: you or your contractor?", "href": "construction.html"}, "home": {"n": "Home", "x": 98, "y": 362, "t": "Home, family and property income", "p": "High-value homes, rental property and valuables need cover that reflects today's rebuild costs, rental income and the people who depend on you.", "c": ["Home buildings and contents", "Landlords, including loss of rent", "Jewellery, art and valuables", "Life and family protection"], "a": "If your home were damaged, would the payout rebuild it at today's prices?", "href": "home.html"}}</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
